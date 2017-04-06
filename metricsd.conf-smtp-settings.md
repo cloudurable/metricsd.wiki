@@ -1,3 +1,4 @@
+```hcl
 # ------------------------------------------------------------
 # smtp settings
 #     only necessary if using email features such as email alarmer
@@ -28,3 +29,4 @@ smtp {
 	from_address ="donotreply@mydomain.com"
 	ignore_cert = false
 }
+```
