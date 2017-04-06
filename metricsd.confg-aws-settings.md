@@ -1,4 +1,4 @@
-```markdown
+```hcl
 # ------------------------------------------------------------
 # aws settings
 #    only needed for dev, except "server_role"
@@ -21,9 +21,9 @@
 #     examples: dcos-master consul-master dcos-agent cassandra-node
 # ------------------------------------------------------------
 aws {
-	# local = true
-	# region = "us-east-2"
+    # local = true
+    # region = "us-east-2"
     # ec2_instance_id = "ec2id-999"
-	server_role = "cassandra-node"
+    server_role = "cassandra-node"
 }
 ```
