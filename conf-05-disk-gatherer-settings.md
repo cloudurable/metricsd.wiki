@@ -1,3 +1,4 @@
+```hcl
 # ------------------------------------------------------------
 # disk gatherer settings
 # ------------------------------------------------------------
@@ -32,3 +33,4 @@ disk {
     #fields = ["total", "used", "available", "usedpct", "availablepct", "mount"]
     #alarm_threshold = 75
 }
+```
