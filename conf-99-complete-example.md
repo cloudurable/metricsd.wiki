@@ -121,7 +121,7 @@ aws_alarmer {
 #     list of email addresses to send to
 # ------------------------------------------------------------
 email_alarmer {
-    resend_interval_seconds
+    resend_interval_seconds = 600
     disk_alarm_tos = ["my.app.disk.alarm@mycompany.com", "cto@mycompany.com"]
 }
 
