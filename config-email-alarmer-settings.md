@@ -1,13 +1,19 @@
 ```hcl
 # ------------------------------------------------------------
-# aws alarmer settings
+# email alarmer settings
 # ------------------------------------------------------------
 #
-# disk_alarm_arns string
-#     the aws arns value of who to notify for a disk alarm
-#     not required, cloudwatch alarm is not required to notify anyone
+# resend_interval_seconds string
+#     how often to RE-SEND an alarm email once the first has been sent
+#     -1 for never resend
+#     not supplied or 0 defaults to 300 seconds (5 minutes)
+#     3600 (1 hour) is the maximum interval
+#
+# disk_alarm_tos []string
+#     list of email addresses to send to
 # ------------------------------------------------------------
-aws_alarmer {
-    disk_alarm_arns = "arn:aws:sns:us-east-2:111122223333:DSKALRM"
+email_alarmer {
+    resend_interval_seconds
+    disk_alarm_tos = ["my.app.disk.alarm@mycompany.com", "cto@mycompany.com"]
 }
 ```
