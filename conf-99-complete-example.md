@@ -124,6 +124,7 @@ email_alarmer {
     resend_interval_seconds
     disk_alarm_tos = ["my.app.disk.alarm@mycompany.com", "cto@mycompany.com"]
 }
+
 # ------------------------------------------------------------
 # disk gatherer settings
 # ------------------------------------------------------------
