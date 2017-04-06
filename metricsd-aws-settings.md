@@ -1,3 +1,4 @@
+```markdown
 # ------------------------------------------------------------
 # aws settings
 #    only needed for dev, except "server_role"
@@ -25,3 +26,4 @@ aws {
     # ec2_instance_id = "ec2id-999"
 	server_role = "cassandra-node"
 }
+```
