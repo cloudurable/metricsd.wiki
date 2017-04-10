@@ -1,0 +1,3 @@
+<a href="http://cloudurable.com/kafka-training/index.html">Kafka training</a>, <a href="http://cloudurable.com/kafka-aws-consulting/index.html">Kafka consulting</a>, 
+<a href="http://cloudurable.com/cassandra-course/index.html">Cassandra training</a>, <a href="http://cloudurable.com/kafka-aws-consulting/index.html">Cassandra consulting</a>, 
+<a href="http://cloudurable.com/spark-aws-emr-training/index.html">Spark training</a>, <a href="http://cloudurable.com/spark-aws-emr-consulting/index.html">Spark consulting</a>
